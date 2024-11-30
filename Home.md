@@ -1,7 +1,7 @@
 Welcome to the c_notepad wiki! 
 This wiki covers the program under development, its goals, and its progress.
 
-## development goals
+## Development goals
 
 **Data sharing using the Database.txt file. And develop a program for this.**
 
