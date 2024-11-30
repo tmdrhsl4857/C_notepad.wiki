@@ -8,10 +8,19 @@ This program creates and modifies **Database.txt** to be used in the output modu
 
 _Jeon Tae won_, who was in charge of the development and upgrade of input.c, and _Kim Min gyu_, who was in charge of the design of input.c, are the developers in charge of this program.
 
+If you would like more detailed information, please click the link below.
+
 + [[input.c|input.c]]
 + [[input.c design|input.c design]]
 
 # output_program
+The output.c program is an output module that reads information from database.txt and outputs it in an appropriate format.
+
+In this project, we are developing about 4 output modules and plan to provide functions such as budget calculation and timetable.
+
+_Jeon Tae won_, who was in charge of developing the budget module, _Hyun Joo won_, who was in charge of developing the timetable module, _Kim Seung gon_, who was in charge of developing the To-do List module, and _Hwang Hyeon jong_, who were in charge of developing other modules, are in charge of this program.
+
+If you would like more detailed information, please click the link below.
 
 - [[output(budget).c|output(budget).c]]
 - [[output(todolist).c|output(todolist).c]]
