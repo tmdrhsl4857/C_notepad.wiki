@@ -1,5 +1,5 @@
 Welcome to the c_notepad wiki! 
 
-#input_program
+# input_program
 
-#output_program
+# output_program
