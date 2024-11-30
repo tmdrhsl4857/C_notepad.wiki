@@ -9,12 +9,16 @@ This wiki covers the program under development, its goals, and its progress.
 
 + _Jeon tae won_
   + Core developer
+
 + _Kim Seung gon_
   + Project manager
+
 + _Hyun Joo won_
   + Memory management and optimization
+
 + _Hwang Hyeon jong_
   + file processing developer
+
 + _Kim Min gyu_
   + Quality Assurance and Maintenance
 
