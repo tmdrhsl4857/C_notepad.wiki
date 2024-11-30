@@ -9,20 +9,29 @@ This wiki covers the program under development, its goals, and its progress.
 
 + _Jeon tae won_
   + Core developer
+
 + _Kim Seung gon_
   + Project manager
+
 + _Hyun Joo won_
   + Memory management and optimization
+
 + _Hwang Hyeon jong_
   + file processing developer
+
 + _Kim Min gyu_
   + Quality Assurance and Maintenance
 
 ## Development progress
 
 + November 13 : First plan announced
+  + Project expansion and redistribution of roles.
+
 + November 20: 1st feedback
+  + Modification of development direction.
+
 + November 27: 2nd feedback
+  + Normalization of project documents.
 
 ## input_program
 input.c is a standard input program and is one of the most actively developed codes in the current project.
