@@ -1,7 +1,7 @@
 Welcome to the c_notepad wiki! 
 This wiki covers the program under development, its goals, and its progress.
 
-# input_program
+## input_program
 input.c is a standard input program and is one of the most actively developed codes in the current project.
 
 This program creates and modifies **Database.txt** to be used in the output module.
@@ -13,7 +13,7 @@ If you would like more detailed information, please click the link below.
 + [[input.c|input.c]]
 + [[input.c design|input.c design]]
 
-# output_program
+## output_program
 The output.c program is an output module that reads information from database.txt and outputs it in an appropriate format.
 
 In this project, we are developing about 4 output modules and plan to provide functions such as budget calculation and timetable.
