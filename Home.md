@@ -1,6 +1,18 @@
 Welcome to the c_notepad wiki! 
 This wiki covers the program under development, its goals, and its progress.
 
+## development goals
+
+**Data sharing using the Database.txt file. And develop a program for this.**
+
+## Developers involved in this project
+
++ _Jeon tae won_
++ _Kim Seung gon_
++ _Hyun Joo won_
++ _Hwang Hyeon jong_
++ _Kim Min gyu_
+
 ## input_program
 input.c is a standard input program and is one of the most actively developed codes in the current project.
 
