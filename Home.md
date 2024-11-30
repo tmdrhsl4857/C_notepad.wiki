@@ -3,7 +3,7 @@ This wiki covers the program under development, its goals, and its progress.
 
 # input_program
 
-+ input.c
++ [[input.c|input.c]]
 + input.c design improvements
 
 # output_program
