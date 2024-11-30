@@ -1,4 +1,4 @@
 # Contents
-## input program
 
+## input program
   + [[input.c|input.c]]
