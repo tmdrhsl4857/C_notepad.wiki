@@ -8,6 +8,6 @@ This wiki covers the program under development, its goals, and its progress.
 
 # output_program
 
-- output(budget).c
-- output(todolist).c
-- output(schedule).c
+- [[output(budget).c|output(budget).c]]
+- [[output(todolist).c|output(todolist.c)]]
+- [[output(schedule).c|output(schedule).c]]
