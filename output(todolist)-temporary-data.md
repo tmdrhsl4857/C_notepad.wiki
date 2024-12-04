@@ -1,7 +1,11 @@
-3
-2024-11-23, Complete C project, Finish the to-do list application
+5
+20240410 공부 오픈소스 준비
 0
-2024-11-25, Team meeting, Discuss project requirements
+20241025 공부 기초통계학 준비
 0
-2024-11-30, Submit assignment, Upload to the portal before midnight
+20241022 공부 사이다 준비
+0
+20231122 개인 키보드 준비
+0
+20220709 구매 인터넷 준비
 0
