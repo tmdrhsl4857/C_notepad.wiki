@@ -1,3 +1,8 @@
+Written as of December 4, 2024
+
+Developer in charge: Kim seung gon
+
+``` 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
