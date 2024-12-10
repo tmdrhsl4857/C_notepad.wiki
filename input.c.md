@@ -3,7 +3,8 @@ Written as of November 30, 2024
 
 Developer in charge: **_Jeon tae won_**
 
-```
+```C
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
