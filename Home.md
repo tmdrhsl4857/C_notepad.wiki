@@ -24,7 +24,7 @@ This wiki covers the program under development, its goals, and its progress.
 
 ## Development progress
 
-+ November 13 : First plan announced
++ November 13: First plan announced
   + Project expansion and redistribution of roles.
 
 + November 20: 1st feedback
@@ -32,6 +32,9 @@ This wiki covers the program under development, its goals, and its progress.
 
 + November 27: 2nd feedback
   + Normalization of project documents.
+
++ December 4 : 3rd feedback
+  + Program merger.
 
 ## input_program
 input.c is a standard input program and is one of the most actively developed codes in the current project.
